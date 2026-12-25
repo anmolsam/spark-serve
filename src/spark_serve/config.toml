@@ -1,0 +1,17 @@
+profile = "profile.toml"
+upstream = "http://127.0.0.1:8000/v1"
+host = "127.0.0.1"
+port = 8080
+database = "usage.sqlite"
+max_in_flight = 2
+max_queue = 64
+queue_timeout_s = 90
+aging_s = 20
+upstream_timeout_s = 180
+compaction_max_tokens = 512
+default_priority = "batch"
+
+[callers]
+console = "interactive"
+digest = "compaction"
+worker = "batch"

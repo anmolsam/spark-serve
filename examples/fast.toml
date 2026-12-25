@@ -1,0 +1,17 @@
+model = "example/fast-3b"
+served_model_name = "fast"
+parameters_b = 3
+num_layers = 28
+num_kv_heads = 8
+head_dim = 128
+quantization = "none"
+max_model_len = 8192
+max_num_seqs = 8
+max_num_batched_tokens = 2048
+gpu_memory_utilization = 0.60
+enable_lora = true
+max_loras = 2
+
+[lora_modules]
+editor = "example/editor-adapter"
+reviewer = "example/reviewer-adapter"
